@@ -1,5 +1,6 @@
 # Robot Joint Housing GD&T and DFM Guide: Bearing-Bore Datums, Finish Stock, and Inspection Documents
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25524475.svg)](https://doi.org/10.5281/zenodo.25524475)
 A set of open working documents for robot joint housings: how to annotate the datum scheme for bearing bores, how to record the stock left for secondary CNC finish machining, and which inspection documents to agree before an order is placed. Readers are mechanical designers releasing a housing drawing and the contract shops that machine, finish, and inspect that housing.
 
 License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
