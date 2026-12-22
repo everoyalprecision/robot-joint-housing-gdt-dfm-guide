@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this engineering guide, please cite it using the metadata from this file."
+title: "Robot Joint Housing GD&T and DFM Guide: Bearing-Bore Datums, Secondary CNC Finish Stock, and Inspection Documents"
+version: 1.0.0
+date-released: 2026-12-22
+license: CC-BY-4.0
+repository-code: "https://github.com/everoyalprecision/robot-joint-housing-gdt-dfm-guide"
+authors:
+  - name: "Suzhou Everoyal Precision Co., Ltd."
+    city: "Suzhou"
+    country: "CN"
+    email: "sales@everoyalprecision.com"
+    website: "https://everoyalprecision.com/"
+keywords:
+  - robotics
+  - mechanical-engineering
+  - gdt
+  - dfm
+  - cnc-machining
+  - open-hardware
+abstract: "Open CC-BY-4.0 mechanical engineering working documents covering bearing-bore datum schemes, secondary CNC finish-stock allowances after casting or additive manufacturing, and inspection-document checklists for small-batch robot joint housings."
